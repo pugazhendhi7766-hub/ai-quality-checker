@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Quality Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Prompt Quality Checker</h1>
+        <p class="subtitle">Check and improve your AI prompts</p>
+
+        <textarea id="promptInput"
+            placeholder="Enter your prompt here..."></textarea>
+
+        <div class="buttons">
+            <button onclick="checkPrompt()">Check Prompt</button>
+            <button class="sample" onclick="loadSample()">Load Sample</button>
+            <button class="clear" onclick="clearAll()">Clear</button>
+        </div>
+
+        <p id="errorMessage"></p>
+
+        <div class="result">
+            <h2>Prompt Quality Score</h2>
+            <h1 id="score">0 / 100</h1>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <h3 id="rating">Your Rating</h3>
+
+            <h2>Prompt Components</h2>
+            <div id="componentResults"></div>
+
+            <h2>Improvement Suggestions</h2>
+            <ul id="suggestions"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
